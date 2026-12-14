@@ -212,7 +212,6 @@
 - [software](#software)
 - [sql](#sql)
 - [stable-diffusion](#stable-diffusion)
-- [static-site-generator](#static-site-generator)
 - [sublime-text](#sublime-text)
 - [svelte](#svelte)
 - [swift](#swift)
@@ -1713,6 +1712,8 @@
 
 ## others 
 
+- [tone-3000/tone3000-plugin](https://github.com/tone-3000/tone3000-plugin) - TONE3000 plugin
+- [gigasolo/omavoice](https://github.com/gigasolo/omavoice) - Virtual microphone for Omarchy: noise cancellation and echo cancel for Zoom, Meet, and podcasts
 - [VirtualDrivers/Virtual-Display-Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver) - Add virtual monitors to your windows 10/11 device! Works with VR, OBS, Sunshine, and/or any desktop sharing software.
 - [Klipper3d/klipper](https://github.com/Klipper3d/klipper) - Klipper is a 3d-printer firmware
 - [bytedance/piano_transcription](https://github.com/bytedance/piano_transcription) - 
@@ -2304,11 +2305,6 @@
 ## stable-diffusion 
 
 - [chrislemke/ChatFred](https://github.com/chrislemke/ChatFred) - Alfred workflow using ChatGPT, DALL·E 2 and other models for chatting, image generation and more.
-
-## static-site-generator 
-
-- [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites.
-- [gohugoio/hugo](https://github.com/gohugoio/hugo) - The world’s fastest framework for building websites.
 
 ## sublime-text 
 
